@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from app.seed_zone_exchange import ZONE_EXCHANGE_SEED
+
 SEED_ROWS: dict[str, list[dict[str, Any]]] = {
     "proposal": [{'id': 1,
   'status': '草稿',
@@ -651,5 +653,6 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '登记编号': 'POST-0003',
   '负责人': '善后收尾样例3',
   '生效版本': '善后收尾样例3',
-  '备注说明': '善后收尾样例3'}]
+  '备注说明': '善后收尾样例3'}],
+    **ZONE_EXCHANGE_SEED,
 }
